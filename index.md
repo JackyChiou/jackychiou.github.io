@@ -12,6 +12,7 @@ permalink: /
   <div class="home-cta">
     <a href="/docs/" class="btn btn-primary fs-4">Azure 知識庫</a>
     <a href="/workshop/" class="btn fs-4">Workshop 實作</a>
+    <a href="/tools/" class="btn fs-4">工具</a>
     <a href="/about/" class="btn fs-4">關於我</a>
   </div>
 </div>
@@ -19,6 +20,14 @@ permalink: /
 ## 最近更新
 
 <ul class="update-list">
+  <li>
+    <span class="update-date">2026-12-15</span>
+    <div>
+      <a href="/tools/#markdowner-ya">Markdowner Ya：Windows Markdown 檢視工具</a>
+      <span class="label label-green">工具</span>
+      <p>透過分頁閱讀 Markdown 檔案，支援大綱、搜尋與離線使用。</p>
+    </div>
+  </li>
   <li>
     <span class="update-date">2026-11-11</span>
     <div>
@@ -77,5 +86,9 @@ permalink: /
   <a class="topic-card" href="/workshop/">
     <h3>🛠️ Workshop</h3>
     <p>Landing Zone 與 AI 治理的動手實作課程。</p>
+  </a>
+  <a class="topic-card" href="/tools/">
+    <h3>工具</h3>
+    <p>探索 Markdowner Ya 等實用工具。</p>
   </a>
 </div>

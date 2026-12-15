@@ -27,3 +27,4 @@ bundle exec jekyll build
 - `index.md`: home page
 - `docs/`: Azure knowledge base and articles
 - `workshop/`: workshop materials
+- `tools/`: tools and application introductions
